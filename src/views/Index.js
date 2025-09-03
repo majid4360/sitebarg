@@ -277,7 +277,8 @@ export default function Index() {
                       />
                       <p className="text-lg text-white mt-4 font-semibold">
                         Svelte
-                      </p>
+                      </p>git init
+
                     </div>
                   </a>
                   <a
